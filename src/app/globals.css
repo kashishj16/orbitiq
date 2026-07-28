@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply bg-canvas;
+  }
+  body {
+    @apply bg-canvas text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-accent-soft text-accent;
+  }
+}
+
+@layer utilities {
+  .data-mono {
+    @apply font-mono tabular-nums;
+  }
+}
