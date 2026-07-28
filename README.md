@@ -4,6 +4,18 @@
 
 Built as a product/PM portfolio project. The code proves I can ship a working product; the docs prove I can decide what a product should be. Start with [`docs/decisions.md`](docs/decisions.md) if you only read one thing — it's the honest record of what got cut from the original spec and why.
 
+## Screenshots
+
+![Dashboard](docs/screenshots/ss1.png)
+*Fleet-wide KPIs, status distribution, and recent activity*
+
+![Satellite Fleet](docs/screenshots/ss2.png)
+*Searchable, filterable satellite registry*
+
+![Alerts](docs/screenshots/ss3.png)
+*Priority-sorted alert triage queue*
+
+
 ## The problem
 
 Satellite mission data is usually spread across telemetry reports, maintenance logs, and operator updates. Mission managers spend time cross-referencing tools just to answer: *what needs my attention right now?* OrbitIQ centralizes that into one operational view.
